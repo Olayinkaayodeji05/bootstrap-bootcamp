@@ -1,0 +1,21 @@
+/* Leave room for the fixed navbar so it doesn't cover the page */
+body {
+  padding-top: 72px;
+}
+
+/* Same for the menu links, so section headings stop below the navbar */
+html {
+  scroll-padding-top: 72px;
+}
+
+@media (min-width: 768px) {
+  .news-input {
+    width: 50% !important;
+  }
+  .mapouter {
+    width: 600px !important;
+    max-width: 100%;
+    height: 400px !important;
+    border-radius: 10px;
+  }
+}
